@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Premium Orange + Warm Color Palette */
+  --background: 40 30% 98%;
+  --foreground: 220 25% 12%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 220 25% 12%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 25% 12%;
+
+  /* Primary: vibrant orange — brand color */
+  --primary: 25 95% 50%;
+  --primary-foreground: 0 0% 100%;
+
+  /* Secondary: deep navy/slate for hero, footer sections */
+  --secondary: 222 55% 14%;
+  --secondary-foreground: 0 0% 100%;
+
+  /* Muted: warm light cream */
+  --muted: 38 30% 94%;
+  --muted-foreground: 220 15% 46%;
+
+  /* Accent: warm amber tint */
+  --accent: 38 90% 93%;
+  --accent-foreground: 25 95% 35%;
+
+  /* Destructive red */
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 220 20% 88%;
+  --input: 220 20% 90%;
+  --ring: 25 95% 50%;
+
+  --chart-1: 25 95% 50%;
+  --chart-2: 173 58% 39%;
+  --chart-3: 197 37% 24%;
+  --chart-4: 43 90% 55%;
+  --chart-5: 222 55% 40%;
+
+  --radius: 0.6rem;
+}
+
+.dark {
+  --background: 222 55% 9%;
+  --foreground: 40 30% 95%;
+  --card: 222 45% 12%;
+  --card-foreground: 40 30% 95%;
+  --popover: 222 45% 12%;
+  --popover-foreground: 40 30% 95%;
+  --primary: 25 95% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 222 55% 18%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 222 40% 18%;
+  --muted-foreground: 220 20% 60%;
+  --accent: 38 90% 20%;
+  --accent-foreground: 38 90% 80%;
+  --destructive: 0 62.8% 40%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 222 40% 22%;
+  --input: 222 40% 22%;
+  --ring: 25 95% 55%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans, ui-sans-serif), system-ui, sans-serif;
+}
+
+/* Premium scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: hsl(var(--muted)); }
+::-webkit-scrollbar-thumb { background: hsl(var(--primary) / 0.5); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: hsl(var(--primary)); }
+
+/* Smooth selection highlight */
+::selection { background: hsl(var(--primary) / 0.2); color: hsl(var(--foreground)); }
